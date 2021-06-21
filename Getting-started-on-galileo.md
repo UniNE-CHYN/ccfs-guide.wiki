@@ -27,6 +27,9 @@ The /home directory is shared among all these nodes.
 
 To launch tasks (jobs) on dell nodes (`node01` - `node10`), you have to use SLURM. On contrary, `node-gpu` and `node-epyc` are independent of SLURM. You can connect to `node-epyc` directly with `ssh` from the master nodes. Then, you can launch tasks from the command line. `node-epyc` serves principally for testing codes or interactive computing (such as notebooks), but you should not consume too many CPUs for longer periods of time, as the resource is shared among many users. As for GPU node, it is reserved for users who need to use GPU for their computations and have a suitable code. Should you require access to the GPU node, please contact the administrator.
 
+There is a link to simple schema of the cluster's architecture:
+
+
 ## R
 
 If you use R, consider using Rstudio which is available under the address: `http://galileo.unine.ch:8787/`. Use your CCFS (galileo) credentials to sign in. The backend is running on the `epyc-node`, and, consequenntly, Rstudio has access to your galileo home. Rstudio serves for interactive computing. Intensive jobs (multiple CPU over multiple hours) should be submitted via SLURM instead.
