@@ -8,6 +8,8 @@ To connect to galileo, use ssh:
 - on Linux or MacOS, type in your command line: `ssh <your_username>@galileo.unine.ch` (substitute <username> with your login)
 - on Windows, you need an application which allows creating ssh connections.
 
+__TIP for first-time Linux users__: when typing your password on the cluster, you will not see any characters appear (or placeholders, such as `*`). It is expected and common for all Linux systems! Just type your password as usual and press Enter.
+
 ## File transfer and quota
 
 You have a quota of 200 GB in your home directory (/home/<username>). Home is on a fast SSD drive. If you need to store big files, you can use the directory /server/<username>, but do not run jobs from this directory.
@@ -27,7 +29,7 @@ The /home directory is shared among all these nodes.
 
 To launch tasks (jobs) on dell nodes (`node01` - `node10`), you have to use SLURM. On contrary, `node-gpu` and `node-epyc` are independent of SLURM. You can connect to `node-epyc` directly with `ssh` from the master nodes. Then, you can launch tasks from the command line. `node-epyc` serves principally for testing codes or interactive computing (such as notebooks), but you should not consume too many CPUs for longer periods of time, as the resource is shared among many users. As for GPU node, it is reserved for users who need to use GPU for their computations and have a suitable code. Should you require access to the GPU node, please contact the administrator.
 
-There is a link to simple schema of the cluster's architecture:
+There is a link to a simple schema of the cluster's architecture: [schema](https://github.com/UniNE-CHYN/ccfs-guide/wiki/Schema-of-cluster)
 
 
 ## R
